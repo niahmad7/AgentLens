@@ -1,0 +1,11 @@
+[project]
+name = "agent-lens"
+version = "0.1.0"
+description = "Intelligent LLM recommendation assistant for agentic workflows — powered by OpenAI Responses API with web search and local Ollama models."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.0.0",
+    "ollama>=0.4.0",
+    "ddg>=0.2.2",
+]
